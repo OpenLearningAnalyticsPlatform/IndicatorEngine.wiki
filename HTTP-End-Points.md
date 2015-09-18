@@ -1,0 +1,1 @@
+This page lists all the HTTP endpoints available with their description and parameters.
